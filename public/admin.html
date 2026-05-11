@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Portal - Online Exam System</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="page-container">
+    <header>
+      <h1>Admin Portal</h1>
+      <p>Manage exams, add questions, and review student results.</p>
+    </header>
+
+    <main>
+      <div class="card admin-card">
+        <div class="section-header">
+          <h2>Create New Exam</h2>
+          <button class="secondary" id="admin-logout">Logout</button>
+        </div>
+        <label>Exam Title</label>
+        <input id="exam-title" placeholder="Example: JavaScript Fundamentals" />
+        <label>Description</label>
+        <textarea id="exam-description" rows="2"></textarea>
+        <label>Duration (minutes)</label>
+        <input id="exam-duration" type="number" min="10" value="30" />
+        <button id="create-exam">Create Exam</button>
+      </div>
+
+      <div class="card admin-card">
+        <div class="section-header">
+          <h2>Exams</h2>
+        </div>
+        <div id="admin-exam-list"></div>
+      </div>
+
+      <div class="card admin-card hidden" id="question-card">
+        <div class="section-header">
+          <h2>Add Question</h2>
+        </div>
+        <p id="question-for"></p>
+        <label>Question Text</label>
+        <textarea id="question-text" rows="2"></textarea>
+        <label>Option 1</label>
+        <input id="option-1" />
+        <label>Option 2</label>
+        <input id="option-2" />
+        <label>Option 3</label>
+        <input id="option-3" />
+        <label>Option 4</label>
+        <input id="option-4" />
+        <label>Correct Answer</label>
+        <input id="correct-answer" placeholder="Enter one of the options exactly" />
+        <label>Marks</label>
+        <input id="question-marks" type="number" value="1" min="1" />
+        <button id="add-question">Add Question</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
